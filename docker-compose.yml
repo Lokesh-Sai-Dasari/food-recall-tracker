@@ -1,0 +1,20 @@
+# docker compose up --build          -> the app on http://localhost:8000
+# docker compose run --rm sync       -> load or refresh the recalls (run once before first use)
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - recall-data:/data
+    restart: unless-stopped
+
+  sync:
+    build: .
+    command: ["python", "-m", "recalls.sync"]
+    volumes:
+      - recall-data:/data
+    profiles: ["tools"]  # not started by "up"; run it on demand or from a scheduler
+
+volumes:
+  recall-data:

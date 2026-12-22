@@ -1,0 +1,25 @@
+# data and build output are never committed
+data/
+out/
+*.db
+*.db-wal
+*.db-shm
+spec.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

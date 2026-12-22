@@ -1,0 +1,669 @@
+[
+ {
+  "recall_number": "F-0127-2013",
+  "reason_for_recall": "In cooperation with the FDA warning to not consume mangoes from Agricola Daniella,Mexico. FreshLine of Indianapolis, Indiana, has initiated a voluntary recall of a limited quantity of expired products that contain fresh-cut mangoes due to the potential risk that the mangoes may contain Salmonella.",
+  "category": "salmonella",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1925-2017",
+  "reason_for_recall": "undeclared soy lecithin and milk.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "milk",
+   "soy"
+  ]
+ },
+ {
+  "recall_number": "F-0192-2023",
+  "reason_for_recall": "Undeclared sulfites",
+  "category": "undeclared_additive",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1941-2016",
+  "reason_for_recall": "IQF 3/4\" Frozen Yellow Onion Dice is voluntarily recalled because it has the potential to be contaminated with Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1203-2015",
+  "reason_for_recall": "Condies Foods, Inc. is recalling Condies brand Bold and Zesty salsa and Dr. Js brand Mild and Medium salsas because they contain the recalled spice cumin, which may contain undeclared peanut protein.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "peanut"
+  ]
+ },
+ {
+  "recall_number": "F-1542-2022",
+  "reason_for_recall": "Products may be contaminated with Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0180-2024",
+  "reason_for_recall": "On 02/03/2023, FRESH IDEATION FOOD GROUP, LLC dba Fresh Creative Cuisine of Baltimore, MD is initiating a recall of various products sold from January 24, 2023 through January 30, 2023 because the products have the potential to be contaminated with Listeria monocytogenes .",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0619-2019",
+  "reason_for_recall": "Deli Star Inc. dba King's Food Products initiated a voluntary recall of Chef s Request professional steak marinade and Buckhead wildlife marinade due to undeclared allergens soy and wheat.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "soy",
+   "wheat"
+  ]
+ },
+ {
+  "recall_number": "F-0625-2018",
+  "reason_for_recall": "Presence of yeast and potential contamination with B. cepacia.",
+  "category": "other_pathogen",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0359-2014",
+  "reason_for_recall": "Manufacturing defect leading to post-process contamination.",
+  "category": "temperature_processing",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2323-2014",
+  "reason_for_recall": "These ricotta cheese products were manufactured from loads of whey protein concentrate that tested positive for beta lactam residues.",
+  "category": "chemical_contaminant",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0147-2020",
+  "reason_for_recall": "Firm received consumer complaint of an allergic reaction after consumption.",
+  "category": "undeclared_allergen",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0519-2020",
+  "reason_for_recall": "11.8 ppm of glyphosate was detected in dry garbanzo beans.",
+  "category": "chemical_contaminant",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0700-2016",
+  "reason_for_recall": "Contaminated with non pathogenic E. Coli",
+  "category": "e_coli",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1791-2015",
+  "reason_for_recall": "The products contain cumin that may be contaminated with undeclared peanut allergens.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "peanut"
+  ]
+ },
+ {
+  "recall_number": "F-1843-2012",
+  "reason_for_recall": "Mount Franklin Foods, LLC. is voluntarily recalling Safeway Autumn Mix, Sunrise Autumn Mix, and Sunrise Indian Corn because the candy contains undeclared milk and sulfites. People with an allergy or severe sensitivity to milk can run the risk of serious or life-threatening allergic reactions if they consume this product.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "milk"
+  ]
+ },
+ {
+  "recall_number": "F-1378-2018",
+  "reason_for_recall": "Shipping container from CA to HI was not held at proper temperature which could cause food items to be contaminated with spoilage organisms or pathogens",
+  "category": "temperature_processing",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1430-2019",
+  "reason_for_recall": "Firm has received complaints of finding pieces of glass in the products.",
+  "category": "foreign_material",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2455-2016",
+  "reason_for_recall": "TreeHouse Foods is recalling products that may be impacted by sunflower seeds contaminated with Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0577-2018",
+  "reason_for_recall": "REEF NET brand Wild Pacific Smoked Salmon, Ready-To-Eat product, is recalled due to undeclared soy lecithin. The firm used soy release agent but did not declare soy lecithin in the ingredients statement. There was no allergens \"Contains\" statement on affected product's label.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "soy"
+  ]
+ },
+ {
+  "recall_number": "F-1700-2017",
+  "reason_for_recall": "Sample of product collected by the State Department of Agriculture tested positive for Listeria Monocytogenes",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0293-2014",
+  "reason_for_recall": "The recalled products are potentially contaminated with Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0403-2018",
+  "reason_for_recall": "RUCKER S MAKIN BATCH CANDIES (RMBC) initiated a voluntary recall of The Toothsome Chocolate Emporium Dark Chocolate Coffee Beans, Dark Chocolate Cranberries, and Dark Chocolate Peanuts following supplier's recall due to undeclared allergen milk.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "milk"
+  ]
+ },
+ {
+  "recall_number": "F-3076-2015",
+  "reason_for_recall": "Good Seed Inc. of Springfield, VA is voluntarily recalling all packages of soybean sprouts and mung bean sprouts because they have the potential to be contaminated with Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1401-2014",
+  "reason_for_recall": "The hot smoked fisheries products in vacuum packages were undercooked and have a potential hazard of Clostridium botulinum toxin formation.",
+  "category": "other_pathogen",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1164-2018",
+  "reason_for_recall": "Wysong Corporation is conducting a voluntary recall of multiple varieties of Protein Key brand protein meals due to undeclared allergen soy.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "soy"
+  ]
+ },
+ {
+  "recall_number": "F-0049-2018",
+  "reason_for_recall": "Pacific Coast Fruit Company, Portland, Oregon is voluntarily recalling multiple types of bagged processed salads based on the potential contamination of Listeria monocytogenes. The firm utilized a portion of the salads that were recalled by their supplier.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1732-2019",
+  "reason_for_recall": "Products were not held at an appropriate temperature due to a mechanical malfunction during transportation.",
+  "category": "temperature_processing",
+  "allergens": []
+ },
+ {
+  "recall_number": "H-0799-2026",
+  "reason_for_recall": "Deviations from current Good Manufacturing Practices (cGMP) that could lead to bacterial pathogen and possible C. Botulinum concerns.",
+  "category": "other_pathogen",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1034-2020",
+  "reason_for_recall": "Products may be moldy prior to the end of the stated shelf life.",
+  "category": "temperature_processing",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1397-2017",
+  "reason_for_recall": "Potential Salmonella contamination.",
+  "category": "salmonella",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0722-2025",
+  "reason_for_recall": "Products contain elevated levels of Lead (Pb): 3.688 ppm",
+  "category": "chemical_contaminant",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0500-2022",
+  "reason_for_recall": "During an FDA investigation the firm was notified that the product contains undeclared milk.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "milk"
+  ]
+ },
+ {
+  "recall_number": "F-1883-2017",
+  "reason_for_recall": "An FDA inspection at the manufacturing facility found seven products that do not properly declare wheat as a sub-ingredient of soy sauce in the ingredient list. Wheat is listed in the Contains statement.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "wheat"
+  ]
+ },
+ {
+  "recall_number": "H-0121-2026",
+  "reason_for_recall": "Listeria monocytogenes. Albertson's store-made deli items contain a recalled bowtie pasta ingredient which was recalled due to Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0198-2013",
+  "reason_for_recall": "During an FDA inspection, microbiological swabs were collected and the results found that 21 sub samples in zones 1, 2 & 3 are positive for Listeria Monocytogenes (L.M.), Listeria innocua (L.I.) or Listeria seeligeri (L.S.). The firm is voluntarily recalling all products manufactured from August 20th to September 10th 2012 due to the possible contamination. All lots with sell by dates on or befo",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0475-2025",
+  "reason_for_recall": "potential for contamination with listeria monocytogenes",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1147-2016",
+  "reason_for_recall": "Pursuant to a consent decree for injunctive relief the recalling firm was ordered to recall all products because they are misbranded, unapproved new drugs and adulterated dietary supplements.",
+  "category": "mislabeling",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0498-2020",
+  "reason_for_recall": "product tested positive for salmonella",
+  "category": "salmonella",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1891-2019",
+  "reason_for_recall": "Products were not held at an appropriate temperature due to a mechanical malfunction during transportation.",
+  "category": "temperature_processing",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1597-2012",
+  "reason_for_recall": "River Ranch was notified that two separate samples of products pulled by the FDA which were produced by River Ranch, tested positive for Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1078-2018",
+  "reason_for_recall": "potential Allergen cross contact in oil used to roast various nuts and seeds products.",
+  "category": "undeclared_allergen",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1438-2016",
+  "reason_for_recall": "Product potentially contaminated with Salmonella.",
+  "category": "salmonella",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1892-2015",
+  "reason_for_recall": "Firm was notified by supplier of apples that Caramel apples may be associated with a current Listeria Monocytogenes outbreak.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0398-2014",
+  "reason_for_recall": "The firm manufactured and distributed 6 salad kits which contained salad dressing supplied by Reser's which was recalled due to possible Listeria Monocytogenes contamination.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1449-2013",
+  "reason_for_recall": "The Peanut Butter products were manufactured using peanut butter recalled by Sunland, Inc. for salmonella.",
+  "category": "salmonella",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1994-2016",
+  "reason_for_recall": "Product was manufactured with an ingredient which has the potential to contain low levels of peanut residue.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "peanut"
+  ]
+ },
+ {
+  "recall_number": "F-0603-2015",
+  "reason_for_recall": "Virginia State (VDACS) found Listeria monocytogenes in Lacteos Santa Martha Quesito Casero Fresh Curd (Best by 9/27/14), FDA made an inspection, were the environmental samples collected came up positive also for Listeria monocytogenes, also the Oasis Brands Inc. sent finish products samples to a private lab, the Lacteos Santa Martha Cuajada en Hoja Queso Casero Hecho a Mano Fresh Curd (Best By dates of 10/18/14 and 11/25/14) came also positive for Listeria monocytogenes. Oasis Brands Inc. is voluntarily recalling ALL their Lacteos Santa Martha brand products manufactured that are within expiration date.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1583-2019",
+  "reason_for_recall": "Firm's supplier notified them of potential E.coli contamination in flour they received.",
+  "category": "e_coli",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-3346-2017",
+  "reason_for_recall": "The firm's supplier (of dates/apricots) found Listeria monocytogenes within their facility. As a safety precaution, the firm has recalled their products that may contain dates/apricots.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2202-2017",
+  "reason_for_recall": "Wegman'\u0019s O'\u0019Brien Hash Browns product, lot B161021, is recalled because it may contain golf ball materials, specifically hard plastic or rubber pieces.",
+  "category": "foreign_material",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0616-2022",
+  "reason_for_recall": "Product may contain undeclared wheat.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "wheat"
+  ]
+ },
+ {
+  "recall_number": "F-0001-2025",
+  "reason_for_recall": "Undeclared wheat. The firm was notified by their supplier that they failed to include the allergen \"wheat\" on the label.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "wheat"
+  ]
+ },
+ {
+  "recall_number": "F-1562-2023",
+  "reason_for_recall": "Foreign material: pieces of a pen (writing utensil).",
+  "category": "foreign_material",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0095-2016",
+  "reason_for_recall": "General Mills is recalling several days of production of Cheerios and Honey Nut Cheerios Cereal because of undeclared wheat.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "wheat"
+  ]
+ },
+ {
+  "recall_number": "F-0815-2017",
+  "reason_for_recall": "Products contain yellow#5 ingredients not declared on the label.",
+  "category": "undeclared_additive",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1848-2015",
+  "reason_for_recall": "Product may contain undeclared peanuts.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "peanut"
+  ]
+ },
+ {
+  "recall_number": "F-2130-2015",
+  "reason_for_recall": "JCB Flavors is conducting a recall on various Seasonings which used ground cumin as an ingredient received in Oct - Dec 2014. JCB Flavors was informed by their supplier of ground cumin, Schiff Food Products, that the product tested positive for trace amounts of peanut allergens.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "peanut"
+  ]
+ },
+ {
+  "recall_number": "F-0446-2021",
+  "reason_for_recall": "Jelly contains undeclared FD&C yellow #5 and blue #1, and unapproved carmoisine (E122)/dye 14720/acid red 14",
+  "category": "undeclared_additive",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0192-2024",
+  "reason_for_recall": "On 02/03/2023, FRESH IDEATION FOOD GROUP, LLC dba Fresh Creative Cuisine of Baltimore, MD is initiating a recall of various products sold from January 24, 2023 through January 30, 2023 because the products have the potential to be contaminated with Listeria monocytogenes .",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1786-2018",
+  "reason_for_recall": "Mondelez Global received notification from a supplier, Associated Milk Producers, Inc. ( AMPI ), of a voluntary recall of Whey Powder Sweet Type as a precautionary measure due to the potential presence of Salmonella. The recalled whey powder is used as an ingredient in various Mondelez Global human food products.",
+  "category": "salmonella",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0588-2019",
+  "reason_for_recall": "Products may be contaminated with Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2845-2017",
+  "reason_for_recall": "Listeria monocytogenes found on food contact surfaces and non-food contact surfaces.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2851-2015",
+  "reason_for_recall": "The firm used the same label clear plastic bags with Nutrition Facts and Ingredients listed for all three type corn tortillas (Yellow, White, and Blue); the color Yellow # 2 was written in lieu of Yellow # 6 for the Blue corn tortilla; additional color ingredients (FD&C BLUE No. 1, FD&C YELLOW No. 2, FD&C RED N. 40, SODIUM BENZOATE) are included for the White and Yellow corn tortillas.",
+  "category": "undeclared_additive",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0823-2013",
+  "reason_for_recall": "Salmon was produced in a plant in Greece, owned by Foppen of the Netherlands, where Salmonella was found on one of the lines.",
+  "category": "salmonella",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2794-2015",
+  "reason_for_recall": "Bubble tea powders contain undeclared allergens.",
+  "category": "undeclared_allergen",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2157-2015",
+  "reason_for_recall": "Spiceco is recalling Pride of Szeged Sweet Hungarian Paprika because it may contain undeclared peanut protein. Spiceco expanded their recall to include additional products that contain the implicated paprika.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "peanut"
+  ]
+ },
+ {
+  "recall_number": "F-1747-2022",
+  "reason_for_recall": "FDA sampling revealed allergen cross contamination. Almond protein in sliced peanuts and Peanut protein in sliced almonds.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "peanut",
+   "tree nuts"
+  ]
+ },
+ {
+  "recall_number": "F-0404-2023",
+  "reason_for_recall": "Product was found to have an elevated amount of Aflatoxin",
+  "category": "chemical_contaminant",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1649-2019",
+  "reason_for_recall": "Products were not held at an appropriate temperature due to a mechanical malfunction during transportation.",
+  "category": "temperature_processing",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1847-2018",
+  "reason_for_recall": "Pasta Spinach with Cavatappi Reser's Fine Food is recalled due to a potential contamination with Cyclospora. The pasta salad contains spinach that was recalled due to a potential contamination with Cyclospora.",
+  "category": "other_pathogen",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2934-2017",
+  "reason_for_recall": "Products recalled due to undeclared allergen -milk",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "milk"
+  ]
+ },
+ {
+  "recall_number": "F-0781-2013",
+  "reason_for_recall": "Zingerman's BAKEHOUSE pastry labels were found not identifying the source of butter and cream ingredients as milk; the source of flour as wheat, and lacking identity of soy allergen found in products.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "milk",
+   "soy",
+   "wheat"
+  ]
+ },
+ {
+  "recall_number": "F-0391-2020",
+  "reason_for_recall": "Possible contamination with Listeria monocytogenes",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0279-2014",
+  "reason_for_recall": "The recalled products are potentially contaminated with Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0220-2015",
+  "reason_for_recall": "Products not manufactured under GMP's",
+  "category": "temperature_processing",
+  "allergens": []
+ },
+ {
+  "recall_number": "H-1080-2026",
+  "reason_for_recall": "Improperly eviscerated which may result in Clostridium botulinum contamination",
+  "category": "other_pathogen",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-1359-2022",
+  "reason_for_recall": "Mars Wrigley Confectionery US, LLC has voluntarily recalling specific varieties of SKITTLES\" Gummies, STARBURST\" Gummies, and LIFE SAVERS\" Gummies due to the potential presence of a very thin metal strand embedded in the gummies or loose in the bag.",
+  "category": "foreign_material",
+  "allergens": []
+ },
+ {
+  "recall_number": "H-0990-2026",
+  "reason_for_recall": "Contains statement does not declare Almond",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "tree nuts"
+  ]
+ },
+ {
+  "recall_number": "F-1174-2024",
+  "reason_for_recall": "May contain foreign material (plastic)",
+  "category": "foreign_material",
+  "allergens": []
+ },
+ {
+  "recall_number": "H-0025-2027",
+  "reason_for_recall": "Product contains undeclared soybean oil and soy lecithin in the Ingredient Statement. Soy was not declared in the Contains statement.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "soy"
+  ]
+ },
+ {
+  "recall_number": "F-2314-2017",
+  "reason_for_recall": "Potential for Listeria monocytogenes contamination",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0695-2019",
+  "reason_for_recall": "Udderly Chocolate ice cream (item #67045), packaged in 1.75 qt. container, is recalled because product contains trace amounts of undeclared color additives Amaranth and Yellow No. 6 in the chocolate freckles and chocolate fudge pieces ingredients.",
+  "category": "undeclared_additive",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2970-2017",
+  "reason_for_recall": "Product may contain undeclared milk.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "milk"
+  ]
+ },
+ {
+  "recall_number": "F-0985-2020",
+  "reason_for_recall": "Product may contain undeclared walnuts.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "tree nuts"
+  ]
+ },
+ {
+  "recall_number": "F-0730-2022",
+  "reason_for_recall": "Firm investigation detected trace amounts of milk through finished product testing.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "milk"
+  ]
+ },
+ {
+  "recall_number": "F-1761-2016",
+  "reason_for_recall": "Organic White Sweet Corn is recalled due to a potential for contamination with Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-3110-2015",
+  "reason_for_recall": "Product may be contaminated with Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0742-2022",
+  "reason_for_recall": "Harvest equipment used in harvesting raw iceberg lettuce was tested by Dole and found to contain Listeria monocytogenes.",
+  "category": "listeria",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0476-2013",
+  "reason_for_recall": "Sunland, Inc. is conducting a voluntary limited recall of its Almond, Peanut, and Cashew Butter products and Tahini and Roasted Blanched Peanut Products, manufactured between May 1, 2010 and September 24, 2012, because these products may be contaminated with Salmonella.",
+  "category": "salmonella",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2092-2015",
+  "reason_for_recall": "Goya Foods is recalling Congri Style Black Beans & Rice, Quinoa Blend Brown Rice & Black Beans, Mexican Rice Mix and Instant Mexican Rice Mix because they may contain undeclared peanut protein allergen.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "peanut"
+  ]
+ },
+ {
+  "recall_number": "F-3104-2017",
+  "reason_for_recall": "Product may contain undeclared milk.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "milk"
+  ]
+ },
+ {
+  "recall_number": "F-1727-2022",
+  "reason_for_recall": "Contains undeclared egg.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "egg"
+  ]
+ },
+ {
+  "recall_number": "F-2250-2017",
+  "reason_for_recall": "RB Manufacturing is recalling Move Free Advance Tablets due to incorrect packaging.",
+  "category": "mislabeling",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-0816-2016",
+  "reason_for_recall": "Fresh Creative Foods is recalling H-E-B Tartar Sauce because of undeclared fish from using the incorrect pre-printed label.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "fish"
+  ]
+ },
+ {
+  "recall_number": "H-0397-2025",
+  "reason_for_recall": "Temperature abuse due to temperature excursion in one shipping trailer",
+  "category": "temperature_processing",
+  "allergens": []
+ },
+ {
+  "recall_number": "F-2025-2012",
+  "reason_for_recall": "The recall was initiated because Rita's Fine Food sandwiches have undeclared milk as a sub-ingredient in cheese.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "milk"
+  ]
+ },
+ {
+  "recall_number": "F-1018-2017",
+  "reason_for_recall": "Pursuant to a consent decree that prohibits the company and its owners for marketing dietary supplements until they, among other things, recall and destroy the dietary supplements that have been manufactured or distributed since April 2, 2014, hire a cGMP expert and receive written permission from FDA to resume operations.",
+  "category": "other",
+  "allergens": []
+ },
+ {
+  "recall_number": "H-0651-2026",
+  "reason_for_recall": "Soy Lecithin listed in ingredients statement, but Soy is not mentioned in the contains statement.",
+  "category": "undeclared_allergen",
+  "allergens": [
+   "soy"
+  ]
+ },
+ {
+  "recall_number": "F-1111-2019",
+  "reason_for_recall": "Product potentially contaminated with Salmonella.",
+  "category": "salmonella",
+  "allergens": []
+ }
+]
